@@ -23,7 +23,7 @@ A snippet of the chat application
 
 1. Clone the repository:
 bash
-git clone https://github.com/yourusername/simple-chat-app.git
+git clone https://github.com/niyatipawade/WT_chat_application.git
 
 2. Open index.html in your web browser:
    - Double-click the index.html file, OR
@@ -55,19 +55,30 @@ This project demonstrates:
 
 ## Future Enhancements
 
-- [ ] Add user names
-- [ ] Implement chat history storage
-- [ ] Add emoji support
-- [ ] Multiple chat themes
-- [ ] Sound notifications
-- [ ] Typing indicator
-- [ ] Delete message functionality
-- [ ] Export chat history
+- Add user names
+- Implement chat history storage
+- Add emoji support
+- Multiple chat themes
+- Typing indicator
+- Delete message functionality
 
 ## Author
 
-*Your Name*
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+1. Neha Khiratkar
+   3CTA_13
+- GitHub: [@knehaamol14-oss](https://github.com/knehaamol14-oss)
+
+2. Nidhi Patil
+   3CTA_14
+- GitHub: [@nidhipatil-21](https://github.com/nidhipatil-21)
+
+3. Niyati Pawade
+   3CTA_15
+- GitHub: [@niyatipawade](https://github.com/niyatipawade)
+
+4. Prachi Dhobale
+   3CTA_16
+   - GitHub: [@Prachidhobale8821](https://github.com/Prachidhobale8821)
+
 
 
